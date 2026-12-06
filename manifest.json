@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Netflix IMDb Ratings",
+  "version": "2.1.0",
+  "description": "Colour-coded IMDb ratings on Netflix thumbnails, cached locally.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://datasets.imdbws.com/*",
+    "https://v3.sg.media-imdb.com/*",
+    "https://api.tvmaze.com/*",
+    "https://www.omdbapi.com/*",
+    "https://www.netflix.com/*"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "action": {
+    "default_popup": "settings.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.netflix.com/*"
+      ],
+      "js": [
+        "cards.js"
+      ],
+      "css": [
+        "cards.css"
+      ]
+    }
+  ]
+}

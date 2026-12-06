@@ -1,0 +1,7 @@
+.nfr-anchor { position: relative !important; }
+.nfr-score { position:absolute; bottom:6px; left:6px; z-index:3; pointer-events:none; padding:3px 6px; border-radius:4px; background:#121419f2; color:#ff8888; font:700 12px/1.25 Arial,sans-serif; box-shadow:0 1px 4px #0008; }
+.nfr-score[data-band="mid"] { color:#ffd36b; }
+.nfr-score[data-band="good"] { color:#b6e887; }
+.nfr-score[data-band="high"] { color:#68eeab; }
+
+.nfr-score[data-band="unknown"] { color:#d0d0d0; }
