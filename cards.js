@@ -49,7 +49,7 @@ function render(card) {
     const badge = document.createElement("span");
     badge.className = "nfr-score";
     request.badge = badge;
-    badge.dataset.band = !result.score ? "unknown" : result.score >= 8 ? "high" : result.score >= 7 ? "good" : result.score >= 5 ? "mid" : "low";
+    badge.dataset.band = !result.score ? "unknown" : result.score > 9 ? "exceptional" : result.score >= 8 ? "high" : result.score >= 7 ? "good" : result.score >= 5 ? "mid" : "low";
     badge.textContent = result.score ? "IMDb " + result.score.toFixed(1) : "IMDb —";
     badge.title = result.score ? result.title + " (" + result.year + ") · IMDb rating out of 10" : result.reason;
     badge.setAttribute("aria-label", badge.title);

@@ -5,3 +5,11 @@
 .nfr-score[data-band="high"] { color:#68eeab; }
 
 .nfr-score[data-band="unknown"] { color:#d0d0d0; }
+
+.nfr-score[data-band="exceptional"] {
+  background: #53218c;
+  color: #fff;
+  border: 2px solid #ffd166;
+  font-weight: 800;
+  box-shadow: 0 1px 5px #000c;
+}
